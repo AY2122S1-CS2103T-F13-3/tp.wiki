@@ -32,9 +32,10 @@ Wrong examples:
 * `Adding a Student: add`. Only the first word should be capitalised.
 
 **Feature Description**
+
 Try not to use "specifed", just give a general description.
-wrong: `Deletes the specified lesson from the specified student in the address book.`
-correct: `Deletes a lesson from a student in the address book`
+not recommended: `Deletes the specified lesson from the specified student in the address book.`
+better: `Deletes a lesson from a student in the address book`
 
 First words should be a verb with s
 correct: `Deletes`
