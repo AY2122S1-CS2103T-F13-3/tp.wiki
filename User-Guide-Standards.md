@@ -41,3 +41,16 @@ First words should be a verb with s
 * correct: `Deletes`
 * wrong: `This will delete...`
 * wrong: `Delete`
+
+
+## Command Summary Table Formatting:
+```
+**Delete Student** | `delete INDEX`<br><br> e.g. `delete 3`
+```
+- Actions are bolded and all capitalised
+- one space to the left and right of `|`
+- 2 breaks
+- no space to the left of first `<br>`
+- space between second `<br>` and `e.g.`
+- no comma after `e.g.`
+- one space after `e.g.`
