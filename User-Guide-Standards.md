@@ -2,7 +2,7 @@ Standards to follow for User Guide
 
 ## Language
 
-* Use student instead of person
+* Use `student` instead of `person`
 * you language
   * avoid passive language if suitable
   * don't use "user"
@@ -28,11 +28,15 @@ Correct e.g. `Adding a student : add`
 ```
 Wrong examples:
 * `Adding a student : add`. Should not have space to the left of `:`. 
-* `Add a student: add. First word should be a verb.
+* `Add a student: add`. First word should have "ing".
 * `Adding a Student: add`. Only the first word should be capitalised.
 
 **Feature Description**
 Try not to use "specifed", just give a general description.
-wrong: "Deletes the specified lesson from the specified student in the address book."
-correct: "Deletes a lesson from a student in the address book
+wrong: `Deletes the specified lesson from the specified student in the address book.`
+correct: `Deletes a lesson from a student in the address book`
 
+First words should be a verb with s
+correct: `Deletes`
+wrong: `This will delete...`
+wrong: `Delete`
