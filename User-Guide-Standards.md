@@ -4,7 +4,8 @@ Standards to follow for User Guide
 
 * Use student instead of person
 * you language
-* 
+  * avoid passive language if suitable
+  * don't use "user"
 
 * Bullet points should end with a full stop for sentences, none for words/phrases.
 * Bullet points should always start with capital letter.<br>
@@ -28,6 +29,10 @@ Correct e.g. `Adding a student : add`
 Wrong examples:
 * `Adding a student : add`. Should not have space to the left of `:`. 
 * `Add a student: add. First word should be a verb.
+* `Adding a Student: add`. Only the first word should be capitalised.
 
 **Feature Description**
-`You can delete Deletes the specified person from the address book.
+Try not to use "specifed", just give a general description.
+wrong: "Deletes the specified lesson from the specified student in the address book."
+correct: "Deletes a lesson from a student in the address book
+
