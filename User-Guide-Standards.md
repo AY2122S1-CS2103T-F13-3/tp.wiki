@@ -34,10 +34,10 @@ Wrong examples:
 **Feature Description**
 
 Try not to use "specifed", just give a general description.
-not recommended: `Deletes the specified lesson from the specified student in the address book.`
-better: `Deletes a lesson from a student in the address book`
+* not recommended: `Deletes the specified lesson from the specified student in the address book.`
+* better: `Deletes a lesson from a student in the address book`
 
 First words should be a verb with s
-correct: `Deletes`
-wrong: `This will delete...`
-wrong: `Delete`
+* correct: `Deletes`
+* wrong: `This will delete...`
+* wrong: `Delete`
