@@ -14,11 +14,16 @@ Standards to follow for User Guide
 
 Correct | Wrong
 --------|------------------
-`e.g.` and `i.e.`| `E.g.` / `i.e` etc.
+`e.g.` `i.e.` `etc.`| `E.g.` / `i.e` `etc`
 
 
 ## Features:
 
+**Section Header**
+```
+## Managing Students
+```
+* should be all caps
 
 **Feature Header**
 
@@ -37,7 +42,7 @@ Try not to use "specifed", just give a general description.
 * not recommended: `Deletes the specified lesson from the specified student in the address book.`
 * better: `Deletes a lesson from a student in the address book`
 
-First words should be a verb with s
+First words should be a verb with 's' (ifpossible)
 * correct: `Deletes`
 * wrong: `This will delete...`
 * wrong: `Delete`
