@@ -33,7 +33,7 @@ Correct e.g. `Adding a student : add`
 ```
 Wrong examples:
 * `Adding a student : add`. Should not have space to the left of `:`. 
-* `Add a student: add`. First word should have "ing".
+* `Add a student: add`. First word should have be a gerund.
 * `Adding a Student: add`. Only the first word should be capitalised.
 
 **Feature Description**
